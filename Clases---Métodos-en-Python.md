@@ -7,8 +7,10 @@ Las clases y los objetos sirven para crear tu propio tipo de datos (es decir, ti
 Comparado con otros lenguajes de programación, el mecanismo de clases de Python agrega clases con un mínimo de nuevas sintaxis y semánticas. Es una mezcla de los mecanismos de clases encontrados en C++ y Modula-3. Las clases de Python proveen todas las características normales de la Programación Orientada a Objetos: el mecanismo de la herencia de clases permite múltiples clases base, una clase derivada puede sobre escribir cualquier método de su(s) clase(s) base, y un método puede llamar al método de la clase base con el mismo nombre. Los objetos pueden tener una cantidad arbitraria de datos de cualquier tipo. Igual que con los módulos, las clases participan de la naturaleza dinámica de Python: se crean en tiempo de ejecución, y pueden modificarse luego de la creación.
 
 La estructura de clase más simple en Python luciría de la siguiente manera:
-class ClassName:
-    statements
+
+`class ClassName:`
+    `statements`
+
 Como puedes ver, la definición de una clase comienza con la palabra clave class, y className sería el nombre de la clase
 
 ### Ejemplo de creacion de una clase llamada person:
@@ -18,7 +20,7 @@ Como puedes ver, la definición de una clase comienza con la palabra clave class
 ### Para crear una instancia (objeto) de esta clase, simplemente haremos lo siguiente:
 `jorge =  Person()`
 
-Esto significa que hemos creado un nuevo objeto jorge del tipo Person. Date cuenta que para crear un objeto solo debemos escribir el nombre de la clase, seguido de unos paréntesis.
+Esto significa que hemos creado un nuevo objeto jorge del tipo Person. Para crear un objeto solo debemos escribir el nombre de la clase, seguido de unos paréntesis.
 
 # _Métodos_
 
@@ -45,3 +47,14 @@ A pesar de que los metodos sean perecidos a funciones, la principal diferencia e
  `jorge.print_name()`
 
  `jorge.print_school()`
+
+### Fuentes Bibliograficas:
+
+* Ali, A.-R. (n.d.). Programacion.net. Retrieved from
+
+ https://programacion.net/articulo/como_funcionan_las_clases_y_objetos_en_python_1505
+
+
+* Fundation, P. S. (n.d.). Python. Retrieved from python.org:
+
+ https://docs.python.org/es/3/tutorial/classes.html
