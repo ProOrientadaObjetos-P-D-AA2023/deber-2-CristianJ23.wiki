@@ -16,7 +16,7 @@ La estructura de clase más simple en Python luciría de la siguiente manera:
     .
     <statement-N>
 
-Como puedes ver, la definición de una clase comienza con la palabra clave class, y className sería el nombre de la clase
+Como se puede notar, la definición de una clase comienza con la palabra clave class, y className sería el nombre de la clase
 
 ### Ejemplo de creacion de una clase llamada person:
     class Person:
