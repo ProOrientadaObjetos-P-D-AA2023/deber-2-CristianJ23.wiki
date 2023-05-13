@@ -8,17 +8,22 @@ Comparado con otros lenguajes de programación, el mecanismo de clases de Python
 
 La estructura de clase más simple en Python luciría de la siguiente manera:
 
-`class ClassName:`
-    `statements`
+    class ClassName:
+
+    <statement-1>
+    .
+    .
+    .
+    <statement-N>
 
 Como puedes ver, la definición de una clase comienza con la palabra clave class, y className sería el nombre de la clase
 
 ### Ejemplo de creacion de una clase llamada person:
-`class Person:
-    pass`
+    class Person:
+    pass
 
 ### Para crear una instancia (objeto) de esta clase, simplemente haremos lo siguiente:
-`jorge =  Person()`
+    jorge =  Person()
 
 Esto significa que hemos creado un nuevo objeto jorge del tipo Person. Para crear un objeto solo debemos escribir el nombre de la clase, seguido de unos paréntesis.
 
@@ -26,9 +31,9 @@ Esto significa que hemos creado un nuevo objeto jorge del tipo Person. Para crea
 
 Los métodos son cómo funciones en Python, ya que se definen con la palabra clave def y cuentan con el mismo formato que las funciones. En nuestra clase, vamos a definir un método que imprima el nombre (name) y la escuela (school) de una persona (Person). La clase se verá de la siguiente manera:
 
-`class Person:
+    class Person:
     name = ''
-    school = ''`
+    school = ''
      
     def print_name(self):
         print self.name
@@ -36,17 +41,17 @@ Los métodos son cómo funciones en Python, ya que se definen con la palabra cla
     def print_school(self):
         print self.school`
      
-`jorge = Person()`
+    jorge = Person()
 
- `jorge.name = 'Jorge'`
+    jorge.name = 'Jorge'
 
- `jorge.school = 'Universidad de la vida'`
+    jorge.school = 'Universidad de la vida'
 
 A pesar de que los metodos sean perecidos a funciones, la principal diferencia es que los métodos necesitan tener un argumento convenientemente llamado self, que se refiere al objeto del método que está siendo llamado (es decir jorge). Al hacer una llamada al método, no necesitamos pasar self como un argumento, Python se encargará de eso por nosotros
 
- `jorge.print_name()`
+     jorge.print_name()
 
- `jorge.print_school()`
+     jorge.print_school()
 
 ### Fuentes Bibliograficas:
 
