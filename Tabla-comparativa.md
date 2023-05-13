@@ -4,4 +4,4 @@
 
 ***
 
-![Screenshot 2023-05-12 225300](https://github.com/ProOrientadaObjetos-P-D-AA2023/deber-2-CristianJ23/assets/116311718/b17cc2fb-2958-4f2c-89be-3e8ff54ff884)
+![Screenshot 2023-05-12 235010](https://github.com/ProOrientadaObjetos-P-D-AA2023/deber-2-CristianJ23/assets/116311718/b3a1f9f7-2833-47b1-a0d2-2c36580dc04c)
