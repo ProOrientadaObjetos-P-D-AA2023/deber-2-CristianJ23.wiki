@@ -53,6 +53,8 @@ A pesar de que los metodos sean perecidos a funciones, la principal diferencia e
 
      jorge.print_school()
 
+***
+
 ### Fuentes Bibliograficas:
 
 * Ali, A.-R. (n.d.). Programacion.net. Retrieved from
