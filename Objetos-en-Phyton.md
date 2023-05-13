@@ -37,5 +37,12 @@ Finalmente, se imprimen las propiedades de "Toyota" y se llaman a los métodos "
      toyota.apagar()
 
 
+***
 
+Fuentes Bibliograficas:
 
+Ali, A.-R. (n.d.). Programacion.net. Retrieved from
+https://programacion.net/articulo/como_funcionan_las_clases_y_objetos_en_python_1505
+
+Gómez, J. J. (n.d.). J2logo. Retrieved from 
+j2logo.com: https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/#poo-clases-objeto
